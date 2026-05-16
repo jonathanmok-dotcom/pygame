@@ -1,0 +1,8 @@
+{
+    "map_length": 1600,
+    "num_spikes": 15,
+    "random_seed": 42,
+    "spike_width": 20,
+    "spike_height": 20,
+    "ground_y_offset": 20
+}
